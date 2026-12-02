@@ -16,6 +16,49 @@ Passionate and impact-driven Full Stack Developer with nearly 6 years of experie
 
 ---
 
+## 🏢 Softistx
+
+[**Softistx**](https://softistx.com) builds SaaS products and the open-source libraries behind them: one house stack on Bun, TypeScript, GraphQL and MongoDB, shared by every product.
+
+### Products
+
+| Product | What it does | Status |
+|---------|--------------|--------|
+| **Self-Learning** | Quizzes and self-assessment: subjects, topics, questions, attempts, progress | [Live](https://self-learning.softistx.com) |
+| **Schoolz** | Multi-tenant school management | [Live](https://schoolz.softistx.com) |
+| **Healthix** | Health records for hospitals, clinics, health centres and maternity units | [Live](https://healthix.softistx.com) |
+| **Operix** | Business management: sales, purchasing, stock, accounting, invoicing | [Live](https://operix.softistx.com) |
+| **Bumail** | Bun-native mail server and service: SMTP, DKIM/SPF/DMARC, send API | [Live](https://bumail.softistx.com) |
+| **Publix** | Editorial tool: write, review and publish to social networks | [Live](https://publix.softistx.com) |
+| **Pulsarix** | Project management: issues, kanban, calendar, roadmap, embeddable feedback widget | [Live](https://pulsarix.softistx.com) |
+| **Rouvix** | Lost and found for documents and objects, Cameroon first | [Live](https://rouvix.softistx.com) |
+| **Storix** | Storage with an API, a UI and an embeddable widget | [Live](https://storix.softistx.com) |
+| **Ruxia** | Messaging app whose contacts are AI personas (MCP tools, RAG) | [Live](https://ruxia.softistx.com) |
+| **Chronix** | A new Softistx product, details to come | Coming soon |
+| **Clavix** | Multi-tenant OAuth 2.1 / OpenID Connect identity provider | Coming soon |
+
+### Open source
+
+133 packages are published under the [`@softistx`](https://www.npmjs.com/org/softistx) scope on npm. The main ones:
+
+| Package | What it does | npm | Repo |
+|---------|--------------|-----|------|
+| [`@softistx/janus`](https://www.npmjs.com/package/@softistx/janus) | Embeddable, type-safe identities, sessions and permissions: bring your own database | [![npm](https://img.shields.io/npm/v/@softistx/janus)](https://www.npmjs.com/package/@softistx/janus) | [janus](https://github.com/softistx/janus) |
+| [`@softistx/mail`](https://www.npmjs.com/package/@softistx/mail) | Transactional e-mail with SMTP, Resend and bumail transports | [![npm](https://img.shields.io/npm/v/@softistx/mail)](https://www.npmjs.com/package/@softistx/mail) | [mail](https://github.com/softistx/mail) |
+| [`@softistx/notify`](https://www.npmjs.com/package/@softistx/notify) | Notifications in one flow: in-app, Web Push and mail, per user preference | [![npm](https://img.shields.io/npm/v/@softistx/notify)](https://www.npmjs.com/package/@softistx/notify) | [notify](https://github.com/softistx/notify) |
+| [`@softistx/push`](https://www.npmjs.com/package/@softistx/push) | Web Push on WebCrypto (VAPID, RFC 8291/8292), no runtime dependency | [![npm](https://img.shields.io/npm/v/@softistx/push)](https://www.npmjs.com/package/@softistx/push) | [notify](https://github.com/softistx/notify) |
+| [`@softistx/mongo`](https://www.npmjs.com/package/@softistx/mongo) | Typed MongoDB collections from a Zod schema | [![npm](https://img.shields.io/npm/v/@softistx/mongo)](https://www.npmjs.com/package/@softistx/mongo) | [data](https://github.com/softistx/data) |
+| [`@softistx/redis`](https://www.npmjs.com/package/@softistx/redis) | Redis on Bun's own client: caches, locks, pub/sub, rate limits, queues | [![npm](https://img.shields.io/npm/v/@softistx/redis)](https://www.npmjs.com/package/@softistx/redis) | [data](https://github.com/softistx/data) |
+| [`@softistx/s3`](https://www.npmjs.com/package/@softistx/s3) | S3 on Bun's own client with typed keys | [![npm](https://img.shields.io/npm/v/@softistx/s3)](https://www.npmjs.com/package/@softistx/s3) | [data](https://github.com/softistx/data) |
+| [`@softistx/riva`](https://www.npmjs.com/package/@softistx/riva) | Signals, query and mutation engine with a normalized cache for React | [![npm](https://img.shields.io/npm/v/@softistx/riva)](https://www.npmjs.com/package/@softistx/riva) | [riva](https://github.com/softistx/riva) |
+| [`@softistx/limix`](https://www.npmjs.com/package/@softistx/limix) | Policy engine for REST and GraphQL with signed remote rules | [![npm](https://img.shields.io/npm/v/@softistx/limix)](https://www.npmjs.com/package/@softistx/limix) | [limix](https://github.com/softistx/limix) |
+| [`@softistx/graxia`](https://www.npmjs.com/package/@softistx/graxia) | Bun-native GraphQL server engine | [![npm](https://img.shields.io/npm/v/@softistx/graxia)](https://www.npmjs.com/package/@softistx/graxia) | [graxia](https://github.com/softistx/graxia) |
+| [`@softistx/alxia`](https://www.npmjs.com/package/@softistx/alxia) | Zero-dependency, type-safe HTTP framework for Bun, with its modules | [![npm](https://img.shields.io/npm/v/@softistx/alxia)](https://www.npmjs.com/package/@softistx/alxia) | [alxia](https://github.com/softistx/alxia) |
+
+More on [GitHub](https://github.com/softistx): `ai`, `telemetry`, `graphql`, `http`, `di`, `domain`, `zod`, `devkit` and others. The component library `@softistx/material` is private.
+
+---
+
 ## 🛠️ Tech Stack
 
 ### 🔹 Languages
@@ -29,13 +72,13 @@ Passionate and impact-driven Full Stack Developer with nearly 6 years of experie
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🔹 Backend & API Design
-- **Core Stacks:** Java 8+ (Java 25), Spring Boot (Spring Boot 4), Kotlin, RESTful APIs
-- **Event-Driven & Messaging:** Redis, BullMQ
-- **API & Specs:** OpenAPI 3.1, GraphQL, GraphQL Federation v2 (Apollo Federation, Hive Gateway), GraphQL Yoga, REST
+- **Core Stacks:** Java 8+ (Java 25), Spring Boot (Spring Boot 4), Kotlin, Bun runtime, RESTful APIs
+- **Event-Driven & Messaging:** Redis (queues), BullMQ, Web Push (VAPID)
+- **API & Specs:** OpenAPI 3.1, GraphQL, GraphQL Federation v2 (Apollo Federation, Hive Gateway), GraphQL Yoga, MCP, REST
 - **Security & IAM:** OAuth 2.1, Spring Security (OAuth Authorization Server), Single Sign-On (SSO)
 
 ### 🔹 Frontend & Cross-Platform
-- **Web Frameworks:** React (React Router v7), Angular 19
+- **Web Frameworks:** React (React Router v7, React Router 8), Angular 19
 - **Design & Styling:** Tailwind CSS v4, shadcn/ui, CSS3, HTML5
 - **Tooling & State:** Vite, Storybook 10, Redux Toolkit, TanStack Query, RxJS, Zod, Biome
 - **Mobile & Cross-Platform:** Flutter, React Native, Jetpack Compose, Compose Multiplatform, Kotlin Multiplatform
@@ -47,12 +90,12 @@ Passionate and impact-driven Full Stack Developer with nearly 6 years of experie
 
 ### 🔹 Testing & DevOps
 - **Testing:** JUnit, Mockito, Cypress, Vitest, WireMock, MSW, Playwright, TDD
-- **DevOps & Containers:** Docker, Kubernetes (K8s)
+- **DevOps & Containers:** Docker, Docker Compose on a VPS behind Traefik, Kubernetes (K8s)
 - **CI/CD:** GitHub Actions, GitLab CI, Jenkins
 
 ### 🔹 AI Agents & Dev
 - **Frameworks & Protocol:** Model Context Protocol (MCP), LangChain
-- **AI Tooling:** AI Code Review, AI-Assisted Development, Agentic Workflows, Prompt Engineering
+- **AI Tooling:** Claude Code agentic workflows, MCP servers, AI Code Review, AI-Assisted Development, Prompt Engineering
 
 ### 🔹 Systems & Infrastructure
 - **Server:** Nginx, VPS Administration

@@ -2,7 +2,7 @@
 
 **Full Stack Developer | Java/Kotlin Developer | Javascript/Typescript Developer | AI Agent Builder**
 
-Passionate and impact-driven Full Stack Developer with nearly 6 years of experience designing, building, and optimizing enterprise-grade applications. Specialized in backend architectures (Java, Spring Boot, Microservices, Kotlin) and modern frontend frameworks (React, Angular 19). Proven track record of architecting event-driven systems (Redis, BullMQ), extensible plugin architectures, and AI agentic workflows. Experienced in leading development teams, implementing secure authentication systems (OAuth 2.1), and collaborating in bicultural/bilingual teams. Founder of [**Softistx**](https://softistx.com), a software house building SaaS products and open-source TypeScript/Bun libraries.
+Passionate and impact-driven Full Stack Developer with nearly 6 years of experience designing, building, and optimizing enterprise-grade applications. Specialized in backend architectures (Java, Spring Boot, Microservices, Kotlin) and modern frontend frameworks (React, Angular 19). Proven track record of architecting event-driven systems (Redis, BullMQ), extensible plugin architectures, and AI agentic workflows. Experienced in leading development teams, implementing secure authentication systems (OAuth 2.1), and collaborating in bicultural/bilingual teams.
 
 ---
 
@@ -18,7 +18,7 @@ Passionate and impact-driven Full Stack Developer with nearly 6 years of experie
 
 ## 🏢 Softistx
 
-I founded [**Softistx**](https://softistx.com) to build SaaS products and the open-source libraries behind them: one house stack on Bun, TypeScript, GraphQL and MongoDB, shared by every product.
+[**Softistx**](https://softistx.com) builds SaaS products and the open-source libraries behind them: one house stack on Bun, TypeScript, GraphQL and MongoDB, shared by every product.
 
 ### Products
 
